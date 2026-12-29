@@ -1,0 +1,5 @@
+agent,owner_id,access
+payroll-bot,103,payroll
+server-bot,102,admin_portal
+sales-bot,101,email;crm
+mystery-bot,555,email

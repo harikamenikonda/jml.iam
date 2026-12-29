@@ -1,0 +1,12 @@
+2026-12-29 18:02 JOINER Ash +['crm', 'email'] -[]
+2026-12-29 18:02 JOINER Nikk +['admin_portal', 'email'] -[]
+2026-12-29 18:02 JOINER sumi +['email', 'payroll'] -[]
+2026-12-29 18:04 MOVER Ash +['payroll'] -['crm']
+2026-12-29 18:04 LEAVER Nikk +[] -['admin_portal', 'email']
+2026-12-29 18:12 BLOCKED 101 approve_payments: could pay themselves
+2026-12-29 18:12 BLOCKED 102 email: no active account
+2026-12-29 18:12 APPROVED 103 crm: no conflict
+2026-12-29 18:22 AGENT payroll-bot: OK
+2026-12-29 18:22 AGENT server-bot: DISABLED (owner Nikk left)
+2026-12-29 18:22 AGENT sales-bot: TRIMMED ['crm']
+2026-12-29 18:22 AGENT mystery-bot: DISABLED (no owner)

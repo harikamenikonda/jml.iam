@@ -1,0 +1,10 @@
+{
+  "payroll-bot": [
+    "payroll"
+  ],
+  "server-bot": [],
+  "sales-bot": [
+    "email"
+  ],
+  "mystery-bot": []
+}
